@@ -84,6 +84,18 @@ me = {
       <p>Placebo tests and first-passage benchmarks on one-minute data.</p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Crayon99-droid/crypto-strategy-research/tree/main/reports">Carry and Volatility Premia</a></h3>
+      <sub>Pre-registered studies · 2026</sub>
+      <p>Both looked strong in development and had largely faded in unseen data.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Crayon99-droid/crypto-strategy-research/tree/main/paper_tests/against_crowd">Live Data and Forward Test</a></h3>
+      <sub>Running since November 2026</sub>
+      <p>Automated market data collection and a paper test with rules frozen in advance.</p>
+    </td>
+  </tr>
 </table>
 
 ## Toolkit
