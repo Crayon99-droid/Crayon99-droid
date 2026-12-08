@@ -24,7 +24,7 @@ me = {
     "name":      "Rayan Tariq",
     "studying":  "BSc Economics, Abdullah Gül University",
     "based_in":  "Kayseri, Türkiye",
-    "interests": ["market microstructure", "backtest validation", "applied statistics"],
+    "interests": ["markets", "backtesting", "statistics"],
     "speaks":    ["English", "Urdu", "Punjabi", "Turkish", "Hindi"],
     "open_to":   "roles in finance, research and data analytics",
 }
