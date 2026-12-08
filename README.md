@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Rayan Tariq. Economics and quantitative research." />
+  <img src="assets/banner-green.svg" width="100%" alt="Rayan Tariq. Economics and quantitative research." />
 </p>
 
 <p align="center">
